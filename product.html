@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Professional Chef Knife - Crafted from premium Japanese Damascus steel.">
+    <title>Professional Chef Knife | SharpEdge Cutlery</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .product-image-main {
+            width: 100%;
+            height: 500px;
+            background-color: var(--color-dark-gray);
+            border-radius: var(--border-radius);
+            background-image: url('images/chef_knife_1772706879143.png');
+            background-size: cover;
+            background-position: center center;
+            background-repeat: no-repeat;
+            cursor: zoom-in;
+            margin-bottom: 1rem;
+        }
+
+        .product-thumbnails {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 1rem;
+        }
+
+        .thumbnail-img {
+            width: 100%;
+            height: 100px;
+            object-fit: cover;
+            border-radius: var(--border-radius);
+            cursor: pointer;
+            border: 2px solid transparent;
+            transition: all var(--transition-fast);
+            background-color: var(--color-dark-gray);
+        }
+
+        .thumbnail-img.active,
+        .thumbnail-img:hover {
+            border-color: var(--color-white);
+        }
+
+        .product-details h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .price-large {
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--color-white);
+            margin-bottom: 1.5rem;
+        }
+
+        .product-meta {
+            margin-bottom: 2rem;
+            border-bottom: 1px solid var(--color-dark-gray);
+            padding-bottom: 2rem;
+        }
+
+        .meta-item {
+            display: flex;
+            margin-bottom: 0.8rem;
+        }
+
+        .meta-item span:first-child {
+            width: 150px;
+            color: var(--color-silver);
+            font-weight: 500;
+        }
+
+        .quantity-selector {
+            display: flex;
+            align-items: center;
+            border: 1px solid var(--color-dark-gray);
+            border-radius: var(--border-radius);
+            width: fit-content;
+            margin-right: 1rem;
+        }
+
+        .quantity-btn {
+            background: none;
+            border: none;
+            color: var(--color-white);
+            padding: 0.8rem 1rem;
+            cursor: pointer;
+        }
+
+        .quantity-input {
+            width: 50px;
+            text-align: center;
+            background: none;
+            border: none;
+            color: var(--color-white);
+            font-size: 1.1rem;
+        }
+
+        /* Tabs */
+        .tabs {
+            margin-top: 4rem;
+        }
+
+        .tab-headers {
+            display: flex;
+            border-bottom: 1px solid var(--color-dark-gray);
+            margin-bottom: 2rem;
+        }
+
+        .tab-btn {
+            background: none;
+            border: none;
+            color: var(--color-silver);
+            font-size: 1.1rem;
+            padding: 1rem 2rem;
+            cursor: pointer;
+            position: relative;
+        }
+
+        .tab-btn.active {
+            color: var(--color-white);
+            font-weight: 600;
+        }
+
+        .tab-btn.active::after {
+            content: '';
+            position: absolute;
+            bottom: -1px;
+            left: 0;
+            width: 100%;
+            height: 2px;
+            background-color: var(--color-white);
+        }
+
+        .review-card {
+            background-color: var(--color-dark-gray);
+            padding: 1.5rem;
+            border-radius: var(--border-radius);
+            margin-bottom: 1.5rem;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="header">
+        <div class="container flex-between">
+            <a href="index.html" class="logo">SharpEdge</a>
+
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="shop.html" class="active">Shop</a>
+                <a href="about.html">About Us</a>
+                <a href="blog.html">Blog</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+
+            <button class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Breadcrumb -->
+    <div class="container" style="padding-top: 100px; padding-bottom: 2rem;">
+        <div class="breadcrumb">
+            <a href="index.html">Home</a> / <a href="shop.html">Shop</a> / <a href="#">Chef Knives</a> / Professional
+            Chef Knife
+        </div>
+    </div>
+
+    <!-- Product Section -->
+    <section class="section container" style="padding-top: 0;">
+        <div class="grid" style="grid-template-columns: 1fr 1fr; gap: 4rem; align-items: start;">
+
+            <!-- Product Images -->
+            <div>
+                <div class="product-image-main"></div>
+                <div class="product-thumbnails">
+                    <img src="images/chef_knife_1772706879143.png" class="thumbnail-img active" alt="Thumb 1">
+                    <img src="images/chef_knife_1772706879143.png" class="thumbnail-img"
+                        style="filter: brightness(0.8);" alt="Thumb 2">
+                    <img src="images/chef_knife_1772706879143.png" class="thumbnail-img" style="filter: contrast(1.2);"
+                        alt="Thumb 3">
+                    <img src="images/chef_knife_1772706879143.png" class="thumbnail-img" style="transform: scaleX(-1);"
+                        alt="Thumb 4">
+                </div>
+            </div>
+
+            <!-- Product Info -->
+            <div class="product-details">
+                <h1>Professional Chef Knife</h1>
+
+                <div class="flex" style="gap: 1rem; margin-bottom: 1.5rem;">
+                    <div class="product-rating" style="margin: 0; font-size: 1.1rem;">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                            class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <a href="#reviews"
+                        style="color: var(--color-silver); font-size: 0.9rem; text-decoration: underline;">(128 Customer
+                        Reviews)</a>
+                </div>
+
+                <div class="price-large">$129.99</div>
+
+                <p style="font-size: 1.1rem; margin-bottom: 2rem; color: #ddd;">
+                    The ultimate workhorse for your kitchen. Hand-forged with 67 layers of premium high-carbon stainless
+                    steel, delivering unmatched precision, durability, and a razor-sharp edge that lasts.
+                </p>
+
+                <div class="product-meta">
+                    <div class="meta-item">
+                        <span>Material:</span>
+                        <span>High-Carbon Stainless Steel (VG-10 Core)</span>
+                    </div>
+                    <div class="meta-item">
+                        <span>Blade Length:</span>
+                        <span>8 Inches (20cm)</span>
+                    </div>
+                    <div class="meta-item">
+                        <span>Handle:</span>
+                        <span>Ergonomic Pakkawood</span>
+                    </div>
+                    <div class="meta-item">
+                        <span>Weight:</span>
+                        <span>245g</span>
+                    </div>
+                    <div class="meta-item">
+                        <span>Availability:</span>
+                        <span style="color: var(--color-success);">In Stock</span>
+                    </div>
+                </div>
+
+                <div class="flex" style="margin-bottom: 2rem;">
+                    <div class="quantity-selector">
+                        <button class="quantity-btn"
+                            onclick="document.getElementById('qty').value = Math.max(1, parseInt(document.getElementById('qty').value) - 1)">-</button>
+                        <input type="number" id="qty" class="quantity-input" value="1" min="1">
+                        <button class="quantity-btn"
+                            onclick="document.getElementById('qty').value = parseInt(document.getElementById('qty').value) + 1">+</button>
+                    </div>
+                    <button class="btn btn-large" style="flex-grow: 1;"><i class="fas fa-shopping-cart"
+                            style="margin-right: 0.5rem;"></i> Add to Cart</button>
+                </div>
+
+                <div style="display: flex; gap: 1rem;">
+                    <button class="btn btn-outline" style="padding: 0.8rem;"><i class="far fa-heart"></i></button>
+                    <button class="btn btn-outline" style="padding: 0.8rem;"><i class="fas fa-share-alt"></i></button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tabs -->
+        <div class="tabs">
+            <div class="tab-headers">
+                <button class="tab-btn active">Description</button>
+                <button class="tab-btn">Care Instructions</button>
+                <button class="tab-btn" id="reviews">Reviews (128)</button>
+            </div>
+
+            <div class="tab-content" style="max-width: 800px; margin: 0 auto; line-height: 1.8;">
+                <h3 style="margin-bottom: 1.5rem;">The Art of Precision</h3>
+                <p>Designed for professional chefs and culinary enthusiasts, the SharpEdge Professional Chef Knife is
+                    the centerpiece of any kitchen. The meticulously crafted 8-inch blade provides the perfect balance
+                    of weight and control, allowing for effortless slicing, dicing, and mincing.</p>
+                <p>The blade is forged using the traditional Honbazuke method, resulting in an exceptionally sharp
+                    12-degree cutting edge. The pakkawood handle is contoured for a secure, comfortable grip, minimizing
+                    fatigue during extended prep work.</p>
+
+                <h4 style="margin: 2rem 0 1rem; color: var(--color-white);">Key Features:</h4>
+                <ul style="list-style-type: disc; padding-left: 1.5rem; color: var(--color-silver);">
+                    <li style="margin-bottom: 0.5rem;">VG-10 Japanese super steel core for ultimate edge retention</li>
+                    <li style="margin-bottom: 0.5rem;">67 layers of Damascus cladding for stain resistance and beauty
+                    </li>
+                    <li style="margin-bottom: 0.5rem;">Full tang construction for superior strength and balance</li>
+                    <li style="margin-bottom: 0.5rem;">Hand-polished spine for enhanced comfort</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                &copy; 2026 SharpEdge Cutlery. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

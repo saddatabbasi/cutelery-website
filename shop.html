@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Shop the best professional kitchen and chef knives at SharpEdge Cutlery.">
+    <title>Shop | SharpEdge Cutlery</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header class="header">
+        <div class="container flex-between">
+            <a href="index.html" class="logo">SharpEdge</a>
+            
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="shop.html" class="active">Shop</a>
+                <a href="about.html">About Us</a>
+                <a href="blog.html">Blog</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+            
+            <button class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Our Collection</h1>
+            <div class="breadcrumb">
+                <a href="index.html">Home</a> / Shop
+            </div>
+        </div>
+    </section>
+
+    <!-- Shop Layout -->
+    <section class="section container">
+        <div class="grid" style="grid-template-columns: 250px 1fr; gap: 3rem;">
+            
+            <!-- Sidebar -->
+            <aside class="sidebar">
+                <div style="background-color: var(--color-dark-gray); padding: 2rem; border-radius: var(--border-radius); position: sticky; top: 100px;">
+                    <h3 style="border-bottom: 1px solid var(--color-silver); padding-bottom: 1rem; margin-bottom: 1.5rem;">Categories</h3>
+                    <ul style="line-height: 2.5;">
+                        <li><a href="#" style="color: var(--color-white); font-weight: 500;">✓ All Products (24)</a></li>
+                        <li><a href="#">Chef Knives (8)</a></li>
+                        <li><a href="#">Knife Sets (4)</a></li>
+                        <li><a href="#">Kitchen Tools (6)</a></li>
+                        <li><a href="#">Scissors (2)</a></li>
+                        <li><a href="#">Accessories (4)</a></li>
+                    </ul>
+
+                    <h3 style="border-bottom: 1px solid var(--color-silver); padding-bottom: 1rem; margin-bottom: 1.5rem; margin-top: 2.5rem;">Filter by Price</h3>
+                    <input type="range" class="form-control" min="10" max="500" value="500" style="padding: 0; height: 5px;">
+                    <div class="flex-between" style="margin-top: 1rem; font-size: 0.9rem;">
+                        <span>$10</span>
+                        <span>$500+</span>
+                    </div>
+                </div>
+            </aside>
+
+            <!-- Product Grid -->
+            <div>
+                <div class="flex-between" style="margin-bottom: 2rem;">
+                    <p>Showing 1-9 of 24 results</p>
+                    <select class="form-control" style="width: auto; padding: 0.5rem 1rem;">
+                        <option>Default Sorting</option>
+                        <option>Sort by Popularity</option>
+                        <option>Sort by Newness</option>
+                        <option>Sort by Price: Low to High</option>
+                        <option>Sort by Price: High to Low</option>
+                    </select>
+                </div>
+
+                <div class="grid grid-3">
+                    <!-- Product 1 -->
+                    <div class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="images/chef_knife_1772706879143.png" alt="Professional Chef Knife">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">Professional Chef Knife</h3>
+                            <div class="product-price">$129.99</div>
+                            <a href="product.html" class="btn btn-outline">View Details</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Product 2 -->
+                    <div class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="images/knife_set_1772706898040.png" alt="5-Piece Knife Set">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">5-Piece Master Set</h3>
+                            <div class="product-price">$349.99</div>
+                            <button class="btn btn-outline">Add to Cart</button>
+                        </div>
+                    </div>
+                    
+                    <!-- Product 3 -->
+                    <div class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="images/kitchen_scissors_1772706919379.png" alt="Kitchen Scissors">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">Heavy-Duty Kitchen Scissors</h3>
+                            <div class="product-price">$39.99</div>
+                            <button class="btn btn-outline">Add to Cart</button>
+                        </div>
+                    </div>
+
+                    <!-- Additional fake products to fill out the grid -->
+                    <div class="product-card">
+                        <div class="product-image-wrapper" style="background-color: #222;">
+                            <img src="images/chef_knife_1772706879143.png" alt="Santoku Knife" style="filter: sepia(0.2) hue-rotate(180deg);">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">Santoku Knife 7"</h3>
+                            <div class="product-price">$119.99</div>
+                            <button class="btn btn-outline">Add to Cart</button>
+                        </div>
+                    </div>
+
+                    <div class="product-card">
+                        <div class="product-image-wrapper" style="background-color: #222;">
+                            <img src="images/chef_knife_1772706879143.png" alt="Paring Knife" style="transform: scale(0.7);">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">Precision Paring Knife</h3>
+                            <div class="product-price">$49.99</div>
+                            <button class="btn btn-outline">Add to Cart</button>
+                        </div>
+                    </div>
+
+                    <div class="product-card">
+                        <div class="product-image-wrapper" style="background-color: #222;">
+                            <img src="images/kitchen_scissors_1772706919379.png" alt="Vegetable Peeler" style="filter: hue-rotate(50deg);">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">Premium Vegetable Peeler</h3>
+                            <div class="product-price">$24.99</div>
+                            <button class="btn btn-outline">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Pagination -->
+                <div class="flex-center" style="margin-top: 4rem; gap: 0.5rem;">
+                    <a href="#" class="btn btn-outline" style="padding: 0.5rem 1rem;">1</a>
+                    <a href="#" class="btn btn-outline" style="padding: 0.5rem 1rem; border-color: var(--color-dark-gray); color: var(--color-silver);">2</a>
+                    <a href="#" class="btn btn-outline" style="padding: 0.5rem 1rem; border-color: var(--color-dark-gray); color: var(--color-silver);">3</a>
+                    <a href="#" class="btn btn-outline" style="padding: 0.5rem 1rem;"><i class="fas fa-chevron-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                &copy; 2026 SharpEdge Cutlery. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

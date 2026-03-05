@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Learn the story behind SharpEdge Cutlery. Premium knives crafted for professionals and home cooks.">
+    <title>About Us | SharpEdge Cutlery</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .about-image {
+            width: 100%;
+            height: 600px;
+            object-fit: cover;
+            border-radius: var(--border-radius);
+        }
+
+        .stat-box {
+            background-color: var(--color-dark-gray);
+            padding: 2rem;
+            text-align: center;
+            border-radius: var(--border-radius);
+            border-bottom: 3px solid var(--color-silver);
+        }
+
+        .stat-number {
+            font-size: 3rem;
+            font-weight: 700;
+            color: var(--color-white);
+            margin-bottom: 0.5rem;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="header">
+        <div class="container flex-between">
+            <a href="index.html" class="logo">SharpEdge</a>
+
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="shop.html">Shop</a>
+                <a href="about.html" class="active">About Us</a>
+                <a href="blog.html">Blog</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+
+            <button class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header"
+        style="background-image: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.8)), url('images/hero_knives_1772706801679.png'); background-size: cover; background-position: center; padding: 150px 0 100px;">
+        <div class="container text-center">
+            <h1>Our Story</h1>
+            <p style="font-size: 1.2rem; max-width: 600px; margin: 1rem auto 0; color: #ddd;">Forging perfection for the
+                modern kitchen.</p>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <section class="section container">
+        <div class="grid" style="grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center;">
+            <div class="animate-on-scroll">
+                <h2 style="text-align: left; margin-bottom: 1.5rem;">The Heritage of SharpEdge</h2>
+                <p style="font-size: 1.1rem; line-height: 1.8; margin-bottom: 1.5rem;">
+                    At SharpEdge Cutlery, we believe every kitchen deserves professional tools. What started as a small
+                    workshop in 2010 has grown into a globally recognized brand trusted by Michelin-starred chefs and
+                    passionate home cooks alike.
+                </p>
+                <p style="font-size: 1.1rem; line-height: 1.8; margin-bottom: 2rem;">
+                    Our philosophy is simple: uncompromising quality. We source only the finest high-carbon stainless
+                    steel and employ master craftsmen who understand the delicate balance between ancient forging
+                    techniques and modern metallurgical science. The result is a blade that delivers precision,
+                    durability, and comfort.
+                </p>
+
+                <h3 style="margin-bottom: 1rem;">Our Commitment</h3>
+                <ul style="list-style-type: none; padding: 0;">
+                    <li style="margin-bottom: 1rem; display: flex; align-items: flex-start; gap: 1rem;">
+                        <i class="fas fa-check-circle" style="color: var(--color-white); margin-top: 0.3rem;"></i>
+                        <span><strong>Lifetime Guarantee:</strong> We stand behind the quality of every knife we
+                            make.</span>
+                    </li>
+                    <li style="margin-bottom: 1rem; display: flex; align-items: flex-start; gap: 1rem;">
+                        <i class="fas fa-check-circle" style="color: var(--color-white); margin-top: 0.3rem;"></i>
+                        <span><strong>Sustainable Sourcing:</strong> Ethical materials from handle to blade tip.</span>
+                    </li>
+                    <li style="margin-bottom: 1rem; display: flex; align-items: flex-start; gap: 1rem;">
+                        <i class="fas fa-check-circle" style="color: var(--color-white); margin-top: 0.3rem;"></i>
+                        <span><strong>Expert Craftsmanship:</strong> Over 100 meticulous steps in producing a single
+                            knife.</span>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="animate-on-scroll" style="transition-delay: 0.2s;">
+                <img src="images/chef_knife_1772706879143.png" alt="Crafting a knife" class="about-image"
+                    style="background-color: var(--color-dark-gray);">
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats -->
+    <section class="section" style="background-color: #0a0a0a;">
+        <div class="container grid grid-4 animate-on-scroll">
+            <div class="stat-box">
+                <div class="stat-number">10+</div>
+                <div style="text-transform: uppercase; letter-spacing: 1px; font-size: 0.9rem;">Years of Excellence
+                </div>
+            </div>
+            <div class="stat-box">
+                <div class="stat-number">5k+</div>
+                <div style="text-transform: uppercase; letter-spacing: 1px; font-size: 0.9rem;">Professional Chefs</div>
+            </div>
+            <div class="stat-box">
+                <div class="stat-number">100k</div>
+                <div style="text-transform: uppercase; letter-spacing: 1px; font-size: 0.9rem;">Happy Customers</div>
+            </div>
+            <div class="stat-box">
+                <div class="stat-number">100%</div>
+                <div style="text-transform: uppercase; letter-spacing: 1px; font-size: 0.9rem;">Quality Guarantee</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                &copy; 2026 SharpEdge Cutlery. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

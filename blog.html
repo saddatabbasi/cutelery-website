@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Read our blog for cooking tips, knife care guides, and professional kitchen advice.">
+    <title>Blog | SharpEdge Cutlery</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .blog-card {
+            background-color: var(--color-dark-gray);
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            transition: transform var(--transition-normal);
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .blog-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .blog-img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            border-bottom: 2px solid #444;
+        }
+
+        .blog-content {
+            padding: 2rem;
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .blog-meta {
+            font-size: 0.85rem;
+            color: var(--color-silver);
+            margin-bottom: 1rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .blog-title {
+            font-size: 1.4rem;
+            margin-bottom: 1rem;
+            line-height: 1.4;
+        }
+
+        .blog-title a {
+            color: var(--color-white);
+        }
+
+        .blog-title a:hover {
+            color: var(--color-silver);
+        }
+
+        .blog-excerpt {
+            color: #ccc;
+            margin-bottom: 1.5rem;
+            flex-grow: 1;
+        }
+
+        .read-more {
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-size: 0.9rem;
+            border-bottom: 1px solid var(--color-white);
+            padding-bottom: 2px;
+            display: inline-block;
+            align-self: flex-start;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="header">
+        <div class="container flex-between">
+            <a href="index.html" class="logo">SharpEdge</a>
+
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="shop.html">Shop</a>
+                <a href="about.html">About Us</a>
+                <a href="blog.html" class="active">Blog</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+
+            <button class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Culinary Insights</h1>
+            <p style="color: var(--color-silver); max-width: 600px; margin: 0 auto;">Expert guides, knife care tips, and
+                professional techniques.</p>
+        </div>
+    </section>
+
+    <!-- Blog Grid -->
+    <section class="section container">
+        <div class="grid grid-3 animate-on-scroll">
+
+            <!-- Article 1 -->
+            <article class="blog-card">
+                <div style="background-color: #1a1a1a;">
+                    <img src="images/chef_knife_1772706879143.png" alt="How to sharpen knives" class="blog-img"
+                        style="object-position: center 20%; filter: brightness(0.8);">
+                </div>
+                <div class="blog-content">
+                    <div class="blog-meta">Maintenance • Oct 15, 2026</div>
+                    <h2 class="blog-title"><a href="#">The Ultimate Guide: How to Sharpen Knives Like a Pro</a></h2>
+                    <p class="blog-excerpt">Maintaining a razor-sharp edge is crucial for safety and precision. Learn
+                        the whetstone techniques used by master chefs to keep your blades in peak condition.</p>
+                    <a href="#" class="read-more">Read Article</a>
+                </div>
+            </article>
+
+            <!-- Article 2 -->
+            <article class="blog-card">
+                <div style="background-color: #1a1a1a;">
+                    <img src="images/knife_set_1772706898040.png" alt="Best knives for cooking" class="blog-img">
+                </div>
+                <div class="blog-content">
+                    <div class="blog-meta">Buying Guide • Sep 28, 2026</div>
+                    <h2 class="blog-title"><a href="#">The 3 Essential Knives Every Home Cook Needs</a></h2>
+                    <p class="blog-excerpt">Overwhelmed by massive knife blocks? We break down why a Chef's Knife,
+                        Paring Knife, and Bread Knife are the holy trinity of kitchen prep.</p>
+                    <a href="#" class="read-more">Read Article</a>
+                </div>
+            </article>
+
+            <!-- Article 3 -->
+            <article class="blog-card">
+                <div style="background-color: #1a1a1a;">
+                    <img src="images/hero_knives_1772706801679.png" alt="Knife care tips" class="blog-img">
+                </div>
+                <div class="blog-content">
+                    <div class="blog-meta">Care Tips • Sep 10, 2026</div>
+                    <h2 class="blog-title"><a href="#">5 Things Ruining Your Premium Knives (And How to Stop)</a></h2>
+                    <p class="blog-excerpt">From glass cutting boards to the dishwasher, discover the subtle habits that
+                        are destroying your blade's edge and how to fix them.</p>
+                    <a href="#" class="read-more">Read Article</a>
+                </div>
+            </article>
+
+            <!-- Article 4 -->
+            <article class="blog-card">
+                <div style="background-color: #1a1a1a;">
+                    <img src="images/kitchen_scissors_1772706919379.png" alt="Professional kitchen tools"
+                        class="blog-img">
+                </div>
+                <div class="blog-content">
+                    <div class="blog-meta">Techniques • Aug 22, 2026</div>
+                    <h2 class="blog-title"><a href="#">Why Kitchen Shears Are the Most Underrated Tool</a></h2>
+                    <p class="blog-excerpt">Think shears are just for opening packaging? Think again. Learn how to
+                        spatchcock poultry and snip herbs like a professional.</p>
+                    <a href="#" class="read-more">Read Article</a>
+                </div>
+            </article>
+
+        </div>
+
+        <!-- Pagination -->
+        <div class="flex-center" style="margin-top: 4rem; gap: 0.5rem;">
+            <a href="#" class="btn btn-outline" style="padding: 0.5rem 1rem;">1</a>
+            <a href="#" class="btn btn-outline"
+                style="padding: 0.5rem 1rem; border-color: var(--color-dark-gray); color: var(--color-silver);">2</a>
+            <a href="#" class="btn btn-outline" style="padding: 0.5rem 1rem;"><i class="fas fa-chevron-right"></i></a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                &copy; 2026 SharpEdge Cutlery. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
